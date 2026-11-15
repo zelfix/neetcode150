@@ -18,7 +18,7 @@ import (
 )
 
 // DefaultDeepSeekModel is the model used unless one is named.
-const DefaultDeepSeekModel = "deepseek-pro"
+const DefaultDeepSeekModel = "deepseek-v4-pro"
 
 // defaultDeepSeekBase is the API root. Overridden in tests by a stand-in
 // server, which is what keeps them from costing money.
@@ -47,7 +47,7 @@ type DeepSeekRates map[string]struct {
 // defaultDeepSeekRates are the published prices as of 2026-11-09. A model
 // not listed here is priced as the dearest one, see pricesFor.
 var defaultDeepSeekRates = DeepSeekRates{
-	"deepseek-pro": {
+	"deepseek-v4-pro": {
 		Peak:    deepseekPrices{CacheHit: 0.044, CacheMiss: 1.32, Output: 3.96},
 		OffPeak: deepseekPrices{CacheHit: 0.022, CacheMiss: 0.66, Output: 1.98},
 	},
